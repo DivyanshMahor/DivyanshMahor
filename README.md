@@ -1,126 +1,151 @@
-<h1 align="center">Hi 👋, I'm Divyansh Mahor</h1>
+# Hi 👋, I'm Divyansh Mahor
 
-<h3 align="center">
-Flutter Developer • Firebase Enthusiast • Building Real-World Mobile Apps 🚀
-</h3>
+### Flutter Developer | Mobile App Developer | Java & Spring Boot Learner
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Flutter+Developer;Firebase+Developer;Java+%7C+Python+Learner;Building+Apps+That+Matter;Always+Learning+🚀" />
-</p>
+I build mobile applications using Flutter and Dart, with a focus on clean code, practical features, and real-world problem solving.
 
-<p align="center">
-<a href="https://github.com/DivyanshMahor">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+Currently exploring backend development with Java and Spring Boot while continuing to improve my mobile development skills.
 
-<a href="https://www.linkedin.com/in/divyansh-mahor/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+📍 India 🇮🇳
 
-<img src="https://komarev.com/ghpvc/?username=DivyanshMahor&style=for-the-badge&color=0e75b6"/>
-</p>
+\
+
 
 ---
 
-# 💫 About Me
+## 👨‍💻 About Me
+
+- 📱 Focused on building Flutter applications.
+- 🔥 Working with Firebase, REST APIs, and state management.
+- ☕ Learning Java and Spring Boot for backend development.
+- 🏗️ Interested in application architecture and scalable software.
+- 🚀 Enjoy turning ideas into working applications.
+- 📚 Always learning, building, and improving.
 
 ```dart
 class Divyansh {
   final String role = "Flutter Developer";
-  final String location = "India 🇮🇳";
+  final String location = "India";
 
   final List<String> skills = [
     "Flutter",
     "Dart",
+    "Riverpod",
     "Firebase",
+    "REST APIs",
     "Java",
-    "Python"
+    "Git",
   ];
 
-  final List<String> currentlyLearning = [
-    "Android Development",
-    "AI/ML",
-    "Clean Architecture"
-  ];
+  final String currentlyLearning =
+      "Java & Spring Boot";
 
-  final String motto =
+  final String mindset =
       "Build. Learn. Improve. Repeat.";
 }
 ```
 
 ---
 
-# ⚡ Tech Stack
+## 🛠️ Tech Stack
 
-<p align="center">
+### Mobile Development
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,python,sqlite,git,github,vscode,androidstudio"/>
 
-</p>
+\
 
----
 
-# 🚀 Featured Projects
+### Backend & Database
 
-| Project | Description |
-|---------|-------------|
-| 📱 **memeVibes** | Meme sharing Flutter application |
-| 🤝 **MilJul** | Community based Flutter app |
-| 🥗 **AI Food Safety Advisor** | AI-powered food safety project |
-| 🛒 **Vane Shopping App** | Modern Flutter shopping application |
 
-### 🔗 Repositories
 
-- ⭐ https://github.com/DivyanshMahor/memeVibes
-- ⭐ https://github.com/DivyanshMahor/miljul-app
-- ⭐ https://github.com/DivyanshMahor/AI-Food-Safety-Advisor
-- ⭐ https://github.com/DivyanshMahor/Vane---Shopping_App
+\
+
+
+### Tools & Technologies
+
+
+
+
+\
+
 
 ---
 
-# 🎯 Current Focus
+## 🚀 Featured Projects
 
-- 🚀 Building production-ready Flutter apps
-- 🔥 Mastering Firebase ecosystem
-- 📱 Learning Native Android (Kotlin)
-- 🤖 Exploring AI integration with Flutter
-- 💼 Preparing for Software Development roles
+### 🩺 BP Tracker
+
+A Flutter-based blood pressure tracking application designed to record and monitor health readings.
+
+- Record systolic and diastolic blood pressure.
+- Track pulse readings.
+- View reading history and statistics.
+- Local data storage using SharedPreferences.
+- Exploring cloud synchronization for family members.
+
+🔗 [View Repository](https://github.com/DivyanshMahor/BP-Tracker)
+
+### 📱 memeVibes
+
+A Flutter application focused on meme sharing and content discovery.
+
+🔗 [View Repository](https://github.com/DivyanshMahor/memeVibes)
+
+### 🤝 MilJul
+
+A community-based Flutter application built to bring people together.
+
+🔗 [View Repository](https://github.com/DivyanshMahor/miljul-app)
+
+### 🥗 AI Food Safety Advisor
+
+An AI-powered project focused on food safety information and awareness.
+
+🔗 [View Repository](https://github.com/DivyanshMahor/AI-Food-Safety-Advisor)
+
+### 🛒 Vane Shopping App
+
+A Flutter shopping application with a modern mobile UI.
+
+🔗 [View Repository](https://github.com/DivyanshMahor/Vane---Shopping_App)
 
 ---
 
-# 🧠 Programming Languages
+## 📚 Currently Learning
 
-```text
-Flutter      ████████████████████ 95%
-Dart         ███████████████████  92%
-Firebase     ██████████████████   88%
-Java         ███████████████      75%
-Python       █████████████        70%
-SQLite       ███████████          65%
-```
+- Java fundamentals and Collections.
+- Spring Boot and REST API development.
+- Exception Handling and backend request flow.
+- Database integration and JPA/Hibernate.
+- Improving Flutter architecture and state management.
+- Building practical, portfolio-ready applications.
 
 ---
 
-# 🌐 Connect With Me
+## 📊 GitHub Statistics
 
-<p align="center">
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=DivyanshMahor&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=DivyanshMahor\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DivyanshMahor&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DivyanshMahor\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-<a href="https://github.com/DivyanshMahor">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/divyansh-mahor/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=DivyanshMahor&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DivyanshMahor\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-<div align="center">
+## 🌐 Connect With Me
 
-### 💻 "Code is not just about solving problems. It's about creating possibilities."
+\<p align="left">   \<a href="[https://github.com/DivyanshMahor](https://github.com/DivyanshMahor)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/divyansh-mahor/](https://www.linkedin.com/in/divyansh-mahor/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
-⭐ **If you like my work, consider giving a star to my repositories!**
+---
 
-</div>
+\<p align="center">
+&#x20; \<b>Building real things. Learning every day. Getting better with every commit. 🚀\</b>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Feel free to explore my repositories and share your feedback!
+\</p>
